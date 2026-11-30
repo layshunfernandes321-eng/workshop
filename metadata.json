@@ -1,0 +1,8 @@
+{
+  "name": "Attendance MAX — Student Performance Analytics",
+  "description": "The hidden patterns behind student performance. An interactive academic intelligence lab combining statistics, visual constellations, support indicators, and optional Gemini insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
